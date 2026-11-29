@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en-AU">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact Us | Bonza M8</title>
+    <meta
+      name="description"
+      content="Contact Bonza M8 - call 0484 555 423 or email ipayload@icloud.com for catering, events and franchise enquiries."
+    />
+    <link rel="icon" href="./images/logo.png" type="image/png" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="header-inner">
+        <a href="./" aria-label="Bonza M8 home">
+          <img class="brand-logo" src="./images/logo.png" alt="Bonza M8" width="120" height="120" />
+        </a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+        <nav class="nav" id="site-nav" aria-label="Primary">
+          <a href="./">Home</a>
+          <a href="./services.html">Services</a>
+          <a href="./contact.html" aria-current="page">Contact Us</a>
+        </nav>
+        <a class="header-phone" href="tel:0484555423">0484 555 423</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="page-hero">
+        <div class="container">
+          <p class="eyebrow">Contact us</p>
+          <h1>Call first - we are ready.</h1>
+          <p>
+            Prefer a message? Use the form below for catering, private events, franchise chats or general Bonza M8
+            enquiries. Open 7 days.
+          </p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container contact-grid">
+          <aside class="contact-card reveal">
+            <h2>Direct contact</h2>
+            <div class="contact-rows">
+              <div>
+                <strong>Phone</strong>
+                <a href="tel:0484555423">0484 555 423</a>
+              </div>
+              <div>
+                <strong>Email</strong>
+                <a href="mailto:ipayload@icloud.com">ipayload@icloud.com</a>
+              </div>
+              <div>
+                <strong>Hours</strong>
+                <span>Open 7 days</span>
+              </div>
+              <div>
+                <strong>Best for</strong>
+                <span>Catering · Events · Franchise · Menu</span>
+              </div>
+              <div>
+                <strong>Preferred CTA</strong>
+                <span>Call us</span>
+              </div>
+            </div>
+          </aside>
+
+          <div class="reveal">
+            <h2 class="section-title" style="margin-bottom: 1.25rem">Send a message</h2>
+            <form class="form" name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+              <input type="hidden" name="form-name" value="contact" />
+              <p class="sr-only">
+                <label>Do not fill this out: <input name="bot-field" /></label>
+              </p>
+
+              <div class="form-row two">
+                <div class="field">
+                  <label for="name">Name</label>
+                  <input id="name" name="name" type="text" autocomplete="name" required />
+                </div>
+                <div class="field">
+                  <label for="phone">Phone</label>
+                  <input id="phone" name="phone" type="tel" autocomplete="tel" required />
+                </div>
+              </div>
+
+              <div class="form-row two">
+                <div class="field">
+                  <label for="email">Email</label>
+                  <input id="email" name="email" type="email" autocomplete="email" required />
+                </div>
+                <div class="field">
+                  <label for="interest">I am interested in</label>
+                  <select id="interest" name="interest">
+                    <option value="General enquiry">General enquiry</option>
+                    <option value="Catering">Catering</option>
+                    <option value="Private event">Private event</option>
+                    <option value="Franchise">Franchise</option>
+                    <option value="Takeaway / menu">Takeaway / menu</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="message">Message</label>
+                <textarea
+                  id="message"
+                  name="message"
+                  placeholder="Tell us about your event, catering needs or franchise interest"
+                  required
+                ></textarea>
+              </div>
+
+              <p class="form-note">Prefer to talk? Call <a href="tel:0484555423">0484 555 423</a>.</p>
+              <button class="btn btn-primary" type="submit">Send message</button>
+              <p class="form-status" role="status" aria-live="polite"></p>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <img class="footer-logo" src="./images/logo.png" alt="Bonza M8" width="120" height="120" />
+          <p>Good food · Great treats · Happy people. Family-owned food chain franchise energy across hospitality.</p>
+        </div>
+        <div>
+          <h3>Pages</h3>
+          <div class="footer-links">
+            <a href="./">Home</a>
+            <a href="./services.html">Services</a>
+            <a href="./contact.html">Contact Us</a>
+          </div>
+        </div>
+        <div>
+          <h3>Contact</h3>
+          <div class="footer-contact">
+            <a href="tel:0484555423">0484 555 423</a>
+            <a href="mailto:ipayload@icloud.com">ipayload@icloud.com</a>
+            <span>Open 7 days · Call preferred</span>
+          </div>
+        </div>
+      </div>
+      <div class="container footer-bottom">
+        <span>© <span data-year></span> Bonza M8</span>
+        <span>Top Mecca Bonza M8</span>
+      </div>
+    </footer>
+
+    <script type="module" src="./src/main.js"></script>
+    <script>
+      document.querySelectorAll("[data-year]").forEach((el) => {
+        el.textContent = new Date().getFullYear();
+      });
+    </script>
+  </body>
+</html>
