@@ -378,29 +378,19 @@ body.has-dark-hero .site-header:not(.is-scrolled):not(.is-open) .logo-for-light 
   justify-content: center;
   align-items: center;
   gap: clamp(0.75rem, 2.5vw, 2rem);
-  padding: 0.85rem 24px 0.35rem;
+  padding: 96px 24px;
+  align-items: center;
 }
 
 .cup {
-  width: min(280px, 70vw);
-  aspect-ratio: 3 / 4.05;
-  border-radius: 20px 20px 42px 42px;
-  overflow: hidden;
-  position: relative;
+  width: min(460px, 100%);
   justify-self: center;
-  background: #e6d3b4;
 }
 
 .cup img {
-  position: absolute;
-  left: 0;
   width: 100%;
-  height: 130%;
-  max-width: none;
-  object-fit: cover;
-  object-position: 8% 62%;
-  bottom: 0;
-  transform: translateY(calc((1 - var(--fill)) * 34%));
+  height: auto;
+  object-fit: contain;
 }
 
 .flavour {
@@ -536,9 +526,56 @@ a.ticket { color: inherit; text-decoration: none; }
 }
 
 .photo-beat .hero-copy { margin-bottom: 2rem; }
-.beat-cone img { object-position: 50% 30%; }
-.beat-party img { object-position: 50% 55%; }
-.beat-van img { object-position: 72% 45%; }
+.beat-cone img { object-position: 28% 22%; }
+.beat-party img { object-position: 50% 45%; }
+.beat-van img { object-position: 30% 50%; }
+
+.beat-cone,
+.beat-party,
+.beat-van { min-height: clamp(30rem, 76vh, 46rem); }
+
+.beat-right { justify-content: flex-end; }
+.beat-right .hero-copy {
+  width: min(32rem, calc(100% - 80px));
+  margin: 0 max(40px, calc((100% - 1120px) / 2)) 100px auto;
+  text-align: right;
+}
+.beat-right h2,
+.beat-right .lead,
+.beat-right p { margin-left: auto; text-align: right; }
+
+.beat-center { align-items: center; justify-content: center; }
+.beat-center::after {
+  background: linear-gradient(to bottom, rgb(16 32 43 / 18%) 0%, rgb(16 32 43 / 55%) 42%, rgb(16 32 43 / 72%) 100%);
+}
+.beat-center .hero-copy {
+  width: min(40rem, calc(100% - 80px));
+  margin: 0 auto;
+  text-align: center;
+}
+.beat-center h2,
+.beat-center .lead,
+.beat-center p { margin-left: auto; margin-right: auto; text-align: center; }
+
+.home-coffee { grid-template-columns: 1.2fr minmax(280px, 0.8fr); }
+.home-coffee .ed-copy { padding: 96px 56px; }
+
+.home-story { padding: 100px 0; }
+.home-story .story-grid { grid-template-columns: 1.05fr 0.95fr; }
+
+.home-franchise {
+  background: var(--accent);
+  color: #fff;
+  padding: 100px 0;
+}
+.home-franchise-inner { max-width: 40rem; text-align: center; }
+.home-franchise h2,
+.home-franchise p { margin-left: auto; margin-right: auto; text-align: center; color: #fff; }
+.home-franchise h2 { max-width: 14ch; }
+.home-franchise .btn { background: var(--light); color: var(--deep); margin-top: 0.4rem; }
+.home-franchise .fine { font-size: 0.98rem; margin-top: 1.2rem; max-width: 36rem; }
+
+.band.home-close { padding: 100px 0; }
 
 .ed {
   display: grid;
@@ -555,6 +592,8 @@ a.ticket { color: inherit; text-decoration: none; }
 
 .ed figure { margin: 0; min-height: 0; height: clamp(14rem, 32vw, 20rem); overflow: hidden; }
 .ed img { width: 100%; height: 100%; object-fit: cover; }
+.home-coffee figure { order: -1; height: auto; overflow: visible; }
+.home-coffee img { width: 100%; height: auto; object-fit: contain; }
 
 .story-grid {
   display: grid;
@@ -971,16 +1010,27 @@ dialog.zoom button {
   .pour { height: auto; }
   .pour-sticky {
     grid-template-columns: 1fr;
-    align-content: start;
-    padding: 0.65rem 16px 0.2rem;
+    align-items: center;
+    padding: 48px 16px;
   }
-  .cup { width: min(210px, 58vw); }
+  .cup { width: min(100%, 420px); }
   .dish figure, .ed figure { height: clamp(13rem, 62vw, 18rem); }
   .hero h1 { font-size: 2.45rem; }
   .hero--sky .hero-img { object-position: 82% 12%; }
   .hero--cart .hero-img { object-position: 80% 30%; }
   .hero--coffee .hero-img { object-position: 100% 40%; }
   .hero--menu .hero-img { object-position: 100% 40%; }
+  .beat-right .hero-copy,
+  .beat-center .hero-copy {
+    width: calc(100% - 40px);
+    margin-bottom: calc(64px + 56px + env(safe-area-inset-bottom));
+  }
+  .beat-right .hero-copy { margin-right: 20px; }
+  .home-coffee .ed-copy { padding: 56px 20px; }
+  .home-coffee figure { height: auto; overflow: visible; }
+  .home-story,
+  .home-franchise,
+  .band.home-close { padding: 56px 0; }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -990,9 +1040,13 @@ dialog.zoom button {
   .pour-sticky {
     position: static;
     height: auto;
-    padding: 0.85rem 1rem 0.4rem;
+    padding: 96px 24px;
     overflow: visible;
   }
   .flavour .grow-hide { max-height: none; }
   .nav-toggle span { transition: none; }
+}
+
+@media (max-width: 800px) and (prefers-reduced-motion: reduce) {
+  .pour-sticky { padding: 48px 16px; }
 }
