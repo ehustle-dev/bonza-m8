@@ -3,158 +3,279 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Bonza M8 | Coffee, Food, Treats &amp; Franchise</title>
-    <meta
-      name="description"
-      content="Bonza M8 - good food, great treats and happy people. Coffee, breakfast, lunch, takeaway, catering and private events. Family owned. Call 0484 555 423."
-    />
-    <link rel="icon" href="./images/logo.png" type="image/png" />
+    <title>Bonza M8 | Coffee, Food, Ice Cream &amp; Slushies</title>
+    <meta name="description" content="Family owned Bonza M8: coffee, brekkie, lunch, takeaway, ice cream and slushies, plus catering and private events. Open 7 days. Call 0484 555 423." />
+    <link rel="canonical" href="https://ehustle-dev.github.io/bonza-m8/" />
+    <meta name="robots" content="index, follow" />
+    <meta name="theme-color" content="#061650" />
+    <link rel="icon" href="./favicon.ico" sizes="any" />
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
+    <link rel="manifest" href="./site.webmanifest" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="en_AU" />
+    <meta property="og:site_name" content="Bonza M8" />
+    <meta property="og:title" content="Bonza M8 | Coffee, Food, Ice Cream &amp; Slushies" />
+    <meta property="og:description" content="Family owned Bonza M8: coffee, brekkie, lunch, takeaway, ice cream and slushies, plus catering and private events. Open 7 days. Call 0484 555 423." />
+    <meta property="og:url" content="https://ehustle-dev.github.io/bonza-m8/" />
+    <meta property="og:image" content="https://ehustle-dev.github.io/bonza-m8/images/social/bonza-m8-social-share-1200x630.jpg" />
+    <meta property="og:image:alt" content="Bonza M8: What's Whippin', M8? Good food. Great treats. Happy people. Call 0484 555 423" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Bonza M8 | Coffee, Food, Ice Cream &amp; Slushies" />
+    <meta name="twitter:description" content="Family owned Bonza M8: coffee, brekkie, lunch, takeaway, ice cream and slushies, plus catering and private events. Open 7 days. Call 0484 555 423." />
+    <meta name="twitter:image" content="https://ehustle-dev.github.io/bonza-m8/images/social/bonza-m8-social-share-1200x630.jpg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;700;800&family=Shrikhand&display=swap" rel="stylesheet" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "Bonza M8",
+        "url": "https://ehustle-dev.github.io/bonza-m8/",
+        "telephone": "+61484555423",
+        "slogan": "Good food. Great treats. Happy people.",
+        "description": "Family owned Bonza M8. Coffee, brekkie, lunch, takeaway, ice cream and slushies, plus catering and private events. Open 7 days.",
+        "logo": "https://ehustle-dev.github.io/bonza-m8/android-chrome-512x512.png",
+        "knowsAbout": ["Coffee", "Breakfast", "Lunch", "Takeaway", "Ice cream", "Slushies", "Catering", "Private events"]
+      }
+    </script>
   </head>
-  <body class="home">
+  <body>
+    <a class="skip" href="#content">Skip to content</a>
     <header class="site-header">
-      <div class="header-inner">
-        <a href="./" aria-label="Bonza M8 home">
-          <img class="brand-logo" src="./images/logo.png" alt="Bonza M8" width="120" height="120" />
+      <div class="header-bar">
+        <a class="logo-hang" href="./">
+          <span class="bolts" aria-hidden="true"><i></i><i></i></span>
+          <picture>
+            <source type="image/webp" srcset="./images/logo/bonza-m8-logo-on-dark-192.webp 1x, ./images/logo/bonza-m8-logo-on-dark-384.webp 2x" />
+            <img src="./images/logo/bonza-m8-logo-on-dark-192.png" srcset="./images/logo/bonza-m8-logo-on-dark-192.png 1x, ./images/logo/bonza-m8-logo-on-dark-384.png 2x" alt="Bonza M8 home" width="96" height="96" />
+          </picture>
         </a>
-        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu">
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open navigation">
           <span></span><span></span><span></span>
         </button>
+        <a class="header-call" href="tel:0484555423" aria-label="Call Bonza M8">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 3.5h3.1l1.3 3.3-2.1 1.2a12.4 12.4 0 0 0 6.2 6.2l1.2-2.1 3.3 1.3v3.1a2 2 0 0 1-2.2 2A16.2 16.2 0 0 1 4.3 5.7a2 2 0 0 1 2.2-2.2z" /></svg>
+        </a>
         <nav class="nav" id="site-nav" aria-label="Primary">
-          <a href="./" aria-current="page">Home</a>
-          <a href="./services.html">Services</a>
-          <a href="./contact.html">Contact Us</a>
+          <a href="./menu.html">Menu</a>
+          <a href="./catering.html">Catering</a>
+          <a href="./locations.html">Locations</a>
+          <a href="./story.html">Our story</a>
+          <a class="nav-franchise" href="./franchise.html">Franchise</a>
+          <a href="./contact.html">Contact</a>
         </nav>
-        <a class="header-phone" href="tel:0484555423">0484 555 423</a>
+        <a class="phone-ticket phone-chip" href="tel:0484555423" aria-label="Call Bonza M8 on 0484 555 423">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 3.5h3.1l1.3 3.3-2.1 1.2a12.4 12.4 0 0 0 6.2 6.2l1.2-2.1 3.3 1.3v3.1a2 2 0 0 1-2.2 2A16.2 16.2 0 0 1 4.3 5.7a2 2 0 0 1 2.2-2.2z" /></svg>
+          0484 555 423
+        </a>
       </div>
     </header>
 
-    <main>
-      <section class="hero">
-        <div class="hero-media" aria-hidden="true">
-          <img src="./images/journey.jpg" alt="" width="1536" height="1024" fetchpriority="high" />
-          <div class="hero-shade"></div>
-        </div>
-        <div class="hero-content">
-          <div class="hero-copy">
-            <h1>Good food. Great treats. Happy people.</h1>
-            <p>
-              Bonza M8 brings coffee, breakfast, lunch, takeaway and celebration catering with a friendly, family-owned
-              vibe - open 7 days.
-            </p>
-            <div class="btn-group">
-              <a class="btn btn-ghost" href="tel:0484555423">Call 0484 555 423</a>
+    <main id="content">
+      <section class="hero hero-home on-navy">
+        <div class="wrap grid-12 align-center">
+          <div class="span-7">
+            <p class="kicker c-sunny">Family owned · Locally owned · Open 7 days</p>
+            <h1 class="c-mango tilt">What's Whippin',<br /> M8?</h1>
+            <p class="lead">Good food. Great treats. Happy people.</p>
+            <p>Coffee, brekkie, lunch, ice cream and slushies, served by a local family who are glad you came.</p>
+            <div class="btn-row">
+              <a class="btn" href="tel:0484555423">Call 0484 555 423</a>
+              <a class="btn btn-secondary" href="./menu.html">See the menu</a>
             </div>
           </div>
-
-          <form class="hero-form form" name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field">
-            <input type="hidden" name="form-name" value="contact" />
-            <p class="sr-only">
-              <label>Do not fill this out: <input name="bot-field" /></label>
-            </p>
-            <h2>Say g'day</h2>
-            <p class="hero-form-lead">Catering, events or franchise chat - send a quick note.</p>
-            <div class="field">
-              <label for="hero-name">Name</label>
-              <input id="hero-name" name="name" type="text" autocomplete="name" required />
+          <div class="span-5">
+            <div class="hero-sign">
+              <div class="ticket-wrap">
+                <div class="ticket">
+                  <div class="ticket__stub">
+                    <small>No.</small>
+                    <b class="ticker" data-ticker>
+                      <span class="ticker__window" aria-hidden="true">
+                        <span class="ticker__reel">
+                          <span>01</span><span>02</span><span>03</span><span>04</span><span>05</span><span>06</span><span>07</span><span>M8</span>
+                        </span>
+                      </span>
+                      <span class="sr-only">M8</span>
+                    </b>
+                  </div>
+                  <div class="ticket__body">
+                    <p class="ticket__label">Now serving</p>
+                  </div>
+                </div>
+              </div>
             </div>
-            <div class="field">
-              <label for="hero-phone">Phone</label>
-              <input id="hero-phone" name="phone" type="tel" autocomplete="tel" required />
-            </div>
-            <div class="field">
-              <label for="hero-interest">I am interested in</label>
-              <select id="hero-interest" name="interest">
-                <option value="General enquiry">General enquiry</option>
-                <option value="Catering">Catering</option>
-                <option value="Private event">Private event</option>
-                <option value="Franchise">Franchise</option>
-                <option value="Takeaway / menu">Takeaway / menu</option>
-              </select>
-            </div>
-            <button class="btn btn-primary" type="submit">Send message</button>
-            <p class="form-status" role="status" aria-live="polite"></p>
-          </form>
-        </div>
-      </section>
-
-      <section class="section-tight">
-        <div class="container trust-row">
-          <article class="trust-card reveal">
-            <h3>Family owned</h3>
-            <p>Local hearts behind every serve.</p>
-          </article>
-          <article class="trust-card reveal">
-            <h3>Locally owned</h3>
-            <p>Built for community and good times.</p>
-          </article>
-          <article class="trust-card reveal">
-            <h3>10+ years</h3>
-            <p>From a simple idea to bigger horizons.</p>
-          </article>
-          <article class="trust-card reveal">
-            <h3>Open 7 days</h3>
-            <p>Coffee, food and treats when you need them.</p>
-          </article>
-        </div>
-      </section>
-
-      <section class="section">
-        <div class="container split">
-          <div class="reveal">
-            <p class="eyebrow">What we offer</p>
-            <h2 class="section-title">Cafe favourites and celebration fuel.</h2>
-            <p class="section-lead">
-              From morning coffee to lunch, takeaway, catering and private events - Bonza M8 is food, ice cream,
-              slushies and happy people under one bright brand.
-            </p>
-            <div class="menu-strip">
-              <span class="menu-chip">Coffee</span>
-              <span class="menu-chip">Breakfast</span>
-              <span class="menu-chip">Lunch</span>
-              <span class="menu-chip">Takeaway</span>
-              <span class="menu-chip">Catering</span>
-              <span class="menu-chip">Private events</span>
-            </div>
-            <div class="btn-group" style="margin-top: 1.5rem">
-              <a class="btn btn-primary" href="./services.html">See services</a>
-              <a class="btn btn-outline" href="tel:0484555423">Call now</a>
-            </div>
-          </div>
-          <div class="media-frame reveal">
-            <img src="./images/logo.png" alt="Bonza M8 logo" width="900" height="899" loading="lazy" />
-            <span class="badge">Top Mecca · Bonza M8</span>
           </div>
         </div>
       </section>
 
-      <section class="section-tight">
-        <div class="container">
-          <p class="eyebrow">Our journey</p>
-          <h2 class="section-title">Big dreams. Great food. Brighter tomorrows.</h2>
-          <p class="section-lead" style="margin-bottom: 1.5rem">
-            From the first cart to food courts and full restaurant plans - same good vibes, bigger horizons.
-          </p>
-          <div class="media-frame reveal">
-            <img
-              src="./images/journey.jpg"
-              alt="Bonza M8 growth journey from idea to restaurant"
-              width="1536"
-              height="1024"
-              loading="lazy"
-            />
+      <section class="band band--vanilla">
+        <div class="wrap grid-12 align-center">
+          <div class="span-5">
+            <h2>Here's what's on.</h2>
+            <p>Coffee and brekkie to start, lunch through the middle of the day, and something cold for the walk home. That's the board, 7 days a week.</p>
+            <p><a class="link" href="./menu.html">See the full menu</a></p>
+          </div>
+          <div class="span-7">
+            <div class="letterboard">
+              <ul class="peg-cloud">
+                <li>C<span class="peg-off">o</span>ffee</li>
+                <li>Brekkie</li>
+                <li>Lunch</li>
+                <li>Takeaway</li>
+                <li>Ice cream</li>
+                <li>Slushies</li>
+                <li>Catering</li>
+                <li>Private events</li>
+              </ul>
+            </div>
           </div>
         </div>
       </section>
 
-      <section class="section">
-        <div class="cta-band reveal">
-          <img src="./images/journey.jpg" alt="" width="1536" height="1024" loading="lazy" />
-          <div class="cta-band-content">
-            <h2>Ready to chat?</h2>
-            <p>Call for the fastest reply - catering, events, franchise or everyday Bonza M8 goodness.</p>
-            <div class="btn-group">
-              <a class="btn btn-primary" href="tel:0484555423">Call 0484 555 423</a>
-              <a class="btn btn-ghost" href="./contact.html">Send a message</a>
+      <section class="band band--vanilla band--tight">
+        <div class="wrap">
+          <h2>Cold, sweet and three colours deep.</h2>
+          <p class="lead">The ice cream and slushies on our logo aren't just for show. They're what the kids make a beeline for, and plenty of the grown-ups too.</p>
+          <div class="treats">
+            <figure class="treat treat--tray">
+              <div class="frame">
+                <span class="sticker" style="--tilt: -3deg">Ice cream</span>
+                <picture>
+                  <source type="image/webp" srcset="./images/photos/treat-bar-ice-cream-cone-4x5-600.webp 600w, ./images/photos/treat-bar-ice-cream-cone-4x5-800.webp 800w, ./images/photos/treat-bar-ice-cream-cone-4x5-1120.webp 1120w" sizes="(max-width: 799px) 92vw, 34vw" />
+                  <img src="./images/photos/treat-bar-ice-cream-cone-4x5-800.jpg" srcset="./images/photos/treat-bar-ice-cream-cone-4x5-600.jpg 600w, ./images/photos/treat-bar-ice-cream-cone-4x5-800.jpg 800w, ./images/photos/treat-bar-ice-cream-cone-4x5-1120.jpg 1120w" sizes="(max-width: 799px) 92vw, 34vw" width="800" height="1000" alt="Ice cream cone with drizzle and sprinkles" loading="lazy" decoding="async" />
+                </picture>
+              </div>
+              <figcaption>
+                <p>Cold, creamy and dripping by the second lick. <span class="confirm">[CONFIRM: soft serve, scoops or both]</span></p>
+              </figcaption>
+            </figure>
+            <figure class="treat">
+              <div class="frame">
+                <span class="sticker" style="--tilt: 2.5deg">Slushies</span>
+                <picture>
+                  <source type="image/webp" srcset="./images/photos/treat-bar-layered-slushie-4x3-700.webp 700w, ./images/photos/treat-bar-layered-slushie-4x3-1000.webp 1000w, ./images/photos/treat-bar-layered-slushie-4x3-1400.webp 1400w" sizes="(max-width: 799px) 92vw, 40vw" />
+                  <img src="./images/photos/treat-bar-layered-slushie-4x3-1000.jpg" srcset="./images/photos/treat-bar-layered-slushie-4x3-700.jpg 700w, ./images/photos/treat-bar-layered-slushie-4x3-1000.jpg 1000w, ./images/photos/treat-bar-layered-slushie-4x3-1400.jpg 1400w" sizes="(max-width: 799px) 92vw, 40vw" width="1000" height="750" alt="Layered blue, pink and yellow slushie in a clear cup" loading="lazy" decoding="async" />
+                </picture>
+              </div>
+              <figcaption>
+                <p>Poured in bright layers and served icy. <span class="confirm">[CONFIRM: flavours]</span></p>
+              </figcaption>
+            </figure>
+            <figure class="treat">
+              <div class="frame">
+                <span class="sticker" style="--tilt: -2deg">Coffee &amp; brekkie</span>
+                <picture>
+                  <source type="image/webp" srcset="./images/photos/treat-bar-flat-white-toastie-4x3-700.webp 700w, ./images/photos/treat-bar-flat-white-toastie-4x3-1000.webp 1000w, ./images/photos/treat-bar-flat-white-toastie-4x3-1400.webp 1400w" sizes="(max-width: 799px) 92vw, 40vw" />
+                  <img src="./images/photos/treat-bar-flat-white-toastie-4x3-1000.jpg" srcset="./images/photos/treat-bar-flat-white-toastie-4x3-700.jpg 700w, ./images/photos/treat-bar-flat-white-toastie-4x3-1000.jpg 1000w, ./images/photos/treat-bar-flat-white-toastie-4x3-1400.jpg 1400w" sizes="(max-width: 799px) 92vw, 40vw" width="1000" height="750" alt="Flat white next to a breakfast toastie" loading="lazy" decoding="async" />
+                </picture>
+              </div>
+              <figcaption>
+                <p>Your morning coffee and something warm to go with it.</p>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="band band--wafer">
+        <div class="wrap grid-12 align-center">
+          <div class="span-5">
+            <h2>Find a Bonza.</h2>
+            <p>Not sure where we are today? Give us a ring and we'll point you the right way.</p>
+            <p><a class="link" href="./locations.html">All locations</a></p>
+          </div>
+          <div class="span-7">
+            <div class="led-frame">
+              <div class="led">
+                <p class="led__label">Now serving at</p>
+                <p class="confirm">[CONFIRM: where to find us]</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <div class="syrup-wrap" data-syrup>
+        <svg class="syrup" viewBox="0 0 1200 28" preserveAspectRatio="none" aria-hidden="true">
+          <path d="M0 6 C150 0 300 12 450 6 S750 0 900 6 S1100 12 1200 6 V28 H0Z" fill="#FF6B12" />
+          <path d="M0 6 C150 0 300 12 450 6 S750 0 900 6 S1100 12 1200 6 V20 H0Z" fill="#FFC61A" />
+          <path d="M0 6 C150 0 300 12 450 6 S750 0 900 6 S1100 12 1200 6 V14 H0Z" fill="#F0067C" />
+          <path d="M0 6 C150 0 300 12 450 6 S750 0 900 6 S1100 12 1200 6 V8 H0Z" fill="#14B2F5" />
+        </svg>
+      </div>
+
+      <section class="band band--slushie">
+        <div class="wrap">
+          <h2>Feeding the whole mob?</h2>
+          <p class="lead">Birthdays, work lunches, school dos and big family get-togethers. Give us a ring and we'll plan the food and the treats with you.</p>
+          <div class="steps">
+            <div class="ticket-wrap dispense"><div class="ticket ticket--vanilla ticket--step"><div class="ticket__stub"><small>No.</small><b>01</b></div><div class="ticket__body"><p class="step-kicker">Call us</p></div></div></div>
+            <div class="ticket-wrap dispense"><div class="ticket ticket--vanilla ticket--step"><div class="ticket__stub"><small>No.</small><b>02</b></div><div class="ticket__body"><p class="step-kicker">Tell us the plan</p></div></div></div>
+            <div class="ticket-wrap dispense"><div class="ticket ticket--vanilla ticket--step"><div class="ticket__stub"><small>No.</small><b>03</b></div><div class="ticket__body"><p class="step-kicker">We lock it in</p></div></div></div>
+            <div class="ticket-wrap dispense"><div class="ticket ticket--vanilla ticket--step"><div class="ticket__stub"><small>No.</small><b>04</b></div><div class="ticket__body"><p class="step-kicker">Enjoy</p></div></div></div>
+          </div>
+          <div class="btn-row">
+            <a class="btn btn-navy" href="./catering.html">Catering &amp; events</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="band band--wafer">
+        <div class="wrap grid-12 align-center">
+          <div class="span-7">
+            <h2>Same good vibes, bigger horizons.</h2>
+            <p>Bonza M8 started with a passion for great treats and a small start. Here's where the road goes.</p>
+            <div class="stage-row">
+              <div class="ticket-wrap dispense"><div class="ticket ticket--vanilla ticket--step"><div class="ticket__stub"><small>No.</small><b>1</b></div><div class="ticket__body"><p class="step-kicker">The idea</p><p class="step-copy">A passion for great treats.</p></div></div></div>
+              <div class="ticket-wrap dispense"><div class="ticket ticket--vanilla ticket--step"><div class="ticket__stub"><small>No.</small><b>2</b></div><div class="ticket__body"><p class="step-kicker">First cart</p><p class="step-copy">Small start, big smiles.</p></div></div></div>
+              <div class="ticket-wrap dispense"><div class="ticket ticket--vanilla ticket--step"><div class="ticket__stub"><small>No.</small><b>3</b></div><div class="ticket__body"><p class="step-kicker">Mobile setup</p><p class="step-copy">Taking Bonza on the road.</p></div></div></div>
+            </div>
+            <p style="margin-top: 1rem"><a class="link" href="./story.html">Read our story</a></p>
+          </div>
+          <div class="span-5">
+            <a class="poster poster--teaser" href="./story.html">
+              <picture>
+                <source type="image/webp" srcset="./images/journey/bonza-m8-journey-poster-800.webp" />
+                <img src="./images/journey/bonza-m8-journey-poster-800.jpg" width="800" height="533" alt="Illustrated Bonza M8 journey: from an idea and a first cart to a mobile van, a food-court counter and a full restaurant, with the Bonza M8 mascot holding an ice cream." loading="lazy" decoding="async" />
+              </picture>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="band band--navy on-navy">
+        <div class="wrap grid-12 align-center">
+          <div class="span-8">
+            <h2 class="c-mango">Fancy running a Bonza of your own?</h2>
+            <p>Let's have a yarn first. No pressure, no brochure spiel.</p>
+            <p>Information only, not an offer. Any franchise will be offered in line with the Franchising Code of Conduct.</p>
+          </div>
+          <div class="span-4">
+            <a class="btn btn-line-mango" href="./franchise.html#enquire">Register interest</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="band band--vanilla close-band">
+        <div class="wrap">
+          <div class="ticket-wrap">
+            <div class="ticket ticket--large">
+              <div class="ticket__stub">
+                <small>No.</small>
+                <b class="ticker" data-ticker>
+                  <span class="ticker__window" aria-hidden="true"><span class="ticker__reel"><span>01</span><span>02</span><span>03</span><span>04</span><span>05</span><span>06</span><span>07</span><span>M8</span></span></span>
+                  <span class="sr-only">M8</span>
+                </b>
+              </div>
+              <div class="ticket__body">
+                <h2 class="ticket-title">Now serving: you.</h2>
+                <a class="ticket-phone" href="tel:0484555423">0484 555 423</a>
+                <p>Open 7 days. Call for the fastest reply.</p>
+                <p><a class="link" href="./contact.html">or send us a message</a></p>
+              </div>
             </div>
           </div>
         </div>
@@ -162,39 +283,44 @@
     </main>
 
     <footer class="site-footer">
-      <div class="container footer-grid">
-        <div>
-          <img class="footer-logo" src="./images/logo.png" alt="Bonza M8" width="120" height="120" />
-          <p>Good food · Great treats · Happy people. Family-owned food chain franchise energy across hospitality.</p>
+      <div class="syrup-wrap" data-syrup>
+        <svg class="syrup" viewBox="0 0 1200 28" preserveAspectRatio="none" aria-hidden="true">
+          <path d="M0 6 C150 0 300 12 450 6 S750 0 900 6 S1100 12 1200 6 V28 H0Z" fill="#FF6B12" />
+          <path d="M0 6 C150 0 300 12 450 6 S750 0 900 6 S1100 12 1200 6 V20 H0Z" fill="#FFC61A" />
+          <path d="M0 6 C150 0 300 12 450 6 S750 0 900 6 S1100 12 1200 6 V14 H0Z" fill="#F0067C" />
+          <path d="M0 6 C150 0 300 12 450 6 S750 0 900 6 S1100 12 1200 6 V8 H0Z" fill="#14B2F5" />
+        </svg>
+      </div>
+      <div class="wrap footer-grid">
+        <div class="footer-brand">
+          <a href="./" aria-label="Bonza M8 home">
+            <img src="./images/logo/bonza-m8-logo-on-dark-192.png" srcset="./images/logo/bonza-m8-logo-on-dark-192.png 1x, ./images/logo/bonza-m8-logo-on-dark-384.png 2x" alt="" width="120" height="120" />
+          </a>
+          <p>Good food. Great treats. Happy people. Ta, M8.</p>
         </div>
         <div>
-          <h3>Pages</h3>
-          <div class="footer-links">
-            <a href="./">Home</a>
-            <a href="./services.html">Services</a>
-            <a href="./contact.html">Contact Us</a>
-          </div>
+          <p class="footer-label">Eat</p>
+          <a href="./menu.html">Menu</a>
+          <a href="./catering.html">Catering</a>
+          <a href="./locations.html">Locations</a>
+          <a href="./story.html">Our story</a>
         </div>
         <div>
-          <h3>Contact</h3>
-          <div class="footer-contact">
-            <a href="tel:0484555423">0484 555 423</a>
-            <a href="mailto:ipayload@icloud.com">ipayload@icloud.com</a>
-            <span>Open 7 days · Call preferred</span>
-          </div>
+          <p class="footer-label">Grow</p>
+          <a href="./franchise.html">Franchise</a>
+        </div>
+        <div>
+          <p class="footer-label">Talk</p>
+          <a href="tel:0484555423">0484 555 423</a>
+          <p><span class="confirm">[CONFIRM: public email]</span></p>
+          <p>Open 7 days <span class="confirm">[CONFIRM: opening times]</span></p>
         </div>
       </div>
-      <div class="container footer-bottom">
-        <span>© <span data-year></span> Bonza M8</span>
-        <span>Top Mecca Bonza M8</span>
+      <div class="wrap footer-bottom">
+        <p>© Bonza M8 · ABN <span class="confirm">[CONFIRM: ABN]</span> · <a href="./privacy.html">Privacy</a></p>
       </div>
     </footer>
-
+    <a class="callbar" href="tel:0484555423">Call 0484 555 423</a>
     <script type="module" src="./src/main.js"></script>
-    <script>
-      document.querySelectorAll("[data-year]").forEach((el) => {
-        el.textContent = new Date().getFullYear();
-      });
-    </script>
   </body>
 </html>

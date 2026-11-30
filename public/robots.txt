@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /services.html
+
+Sitemap: https://ehustle-dev.github.io/bonza-m8/sitemap.xml
