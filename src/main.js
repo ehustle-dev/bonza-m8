@@ -27,64 +27,31 @@ if (toggle && nav) {
 }
 
 if (header) {
-  const onScroll = () => header.classList.toggle("is-scrolled", window.scrollY > 8);
+  const heroPhoto = document.querySelector(".hero-photo");
+  const onScroll = () => {
+    const mark = heroPhoto
+      ? heroPhoto.getBoundingClientRect().bottom <= header.offsetHeight
+      : window.scrollY > 8;
+    header.classList.toggle("is-scrolled", mark);
+  };
   onScroll();
   window.addEventListener("scroll", onScroll, { passive: true });
 }
 
-if (!reduce && "IntersectionObserver" in window) {
-  document.querySelectorAll(".dispense, .sticker").forEach((el) => {
-    if (el.getBoundingClientRect().top > window.innerHeight * 0.92) {
-      el.classList.add("is-waiting");
-    }
-  });
-
-  const seen = new IntersectionObserver(
-    (entries) => {
-      entries.forEach((entry) => {
-        if (!entry.isIntersecting) return;
-        const el = entry.target;
-        el.classList.remove("is-waiting");
-        if (el.classList.contains("sticker")) el.classList.add("is-set");
-        else el.classList.add("is-in");
-        seen.unobserve(el);
-      });
-    },
-    { threshold: 0.2 }
-  );
-
-  document.querySelectorAll(".dispense, .sticker").forEach((el, index) => {
-    el.style.setProperty("--d", `${(index % 4) * 70}ms`);
-    seen.observe(el);
-  });
-
-  const syrups = document.querySelectorAll("[data-syrup]");
-  const syrupWatch = new IntersectionObserver(
-    (entries) => {
-      entries.forEach((entry) => {
-        entry.target.classList.toggle("is-drifting", entry.isIntersecting);
-      });
-    },
-    { threshold: 0.5 }
-  );
-  syrups.forEach((el) => syrupWatch.observe(el));
-
-  const tickers = document.querySelectorAll("[data-ticker]");
-  const tickerWatch = new IntersectionObserver(
-    (entries) => {
-      entries.forEach((entry) => {
-        if (!entry.isIntersecting) return;
-        const el = entry.target;
-        tickerWatch.unobserve(el);
-        el.classList.add("is-arm");
-        requestAnimationFrame(() => {
-          requestAnimationFrame(() => el.classList.add("is-go"));
-        });
-      });
-    },
-    { threshold: 0.55 }
-  );
-  tickers.forEach((el) => tickerWatch.observe(el));
+const reel = document.querySelector(".reel");
+const reelItems = reel ? [...reel.querySelectorAll("li")] : [];
+if (reel && reelItems.length && !reduce && window.matchMedia("(min-width: 800px)").matches) {
+  const setReel = () => {
+    const bounds = reel.getBoundingClientRect();
+    const total = reel.offsetHeight - window.innerHeight;
+    const passed = Math.min(Math.max(-bounds.top, 0), Math.max(total, 1));
+    const index = Math.min(reelItems.length - 1, Math.floor((passed / total) * reelItems.length));
+    reelItems.forEach((item, i) => item.classList.toggle("is-on", i === index));
+  };
+  setReel();
+  window.addEventListener("scroll", setReel, { passive: true });
+} else {
+  reelItems.forEach((item) => item.classList.add("is-on"));
 }
 
 const rail = document.querySelector(".rail");

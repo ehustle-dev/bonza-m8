@@ -26,7 +26,7 @@
     <meta name="twitter:image" content="https://ehustle-dev.github.io/bonza-m8/images/social/bonza-m8-social-share-1200x630.jpg" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;700;800&family=Shrikhand&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,800&display=swap" rel="stylesheet" />
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -41,7 +41,7 @@
       }
     </script>
   </head>
-  <body>
+  <body class="has-dark-hero">
     <a class="skip" href="#content">Skip to content</a>
     <header class="site-header">
       <div class="header-bar">
@@ -74,39 +74,28 @@
     </header>
 
     <main id="content">
-      <section class="hero hero-home on-navy">
-        <div class="wrap grid-12 align-center">
-          <div class="span-7">
-            <p class="kicker c-sunny">Family owned · Locally owned · Open 7 days</p>
-            <h1 class="c-mango tilt">What's Whippin',<br /> M8?</h1>
-            <p class="lead">Good food. Great treats. Happy people.</p>
-            <p>Coffee, brekkie, lunch, ice cream and slushies, served by a local family who are glad you came.</p>
-            <div class="btn-row">
-              <a class="btn" href="tel:0484555423">Call 0484 555 423</a>
-              <a class="btn btn-secondary" href="./menu.html">See the menu</a>
-            </div>
+      <section class="hero-photo">
+        <picture>
+          <source type="image/webp" srcset="./images/photos/locations-slushie-summer-sky-16x9-1280.webp 1280w, ./images/photos/locations-slushie-summer-sky-16x9-1536.webp 1536w" sizes="100vw" />
+          <img class="hero-img" src="./images/photos/locations-slushie-summer-sky-16x9-1280.jpg" srcset="./images/photos/locations-slushie-summer-sky-16x9-1280.jpg 1280w, ./images/photos/locations-slushie-summer-sky-16x9-1536.jpg 1536w" sizes="100vw" width="1536" height="864" alt="Layered slushie held up against a summer sky" fetchpriority="high" decoding="async" />
+        </picture>
+        <div class="wrap">
+          <h1>Coffee, food, ice cream and slushies.</h1>
+          <p class="lead">Good food. Great treats. Happy people.</p>
+          <div class="btn-row">
+            <a class="btn" href="tel:0484555423">Call 0484 555 423</a>
+            <a class="btn btn-secondary" href="./menu.html">See the menu</a>
           </div>
-          <div class="span-5">
-            <div class="hero-sign">
-              <div class="ticket-wrap">
-                <div class="ticket">
-                  <div class="ticket__stub">
-                    <small>No.</small>
-                    <b class="ticker" data-ticker>
-                      <span class="ticker__window" aria-hidden="true">
-                        <span class="ticker__reel">
-                          <span>01</span><span>02</span><span>03</span><span>04</span><span>05</span><span>06</span><span>07</span><span>M8</span>
-                        </span>
-                      </span>
-                      <span class="sr-only">M8</span>
-                    </b>
-                  </div>
-                  <div class="ticket__body">
-                    <p class="ticket__label">Now serving</p>
-                  </div>
-                </div>
-              </div>
-            </div>
+        </div>
+      </section>
+
+      <section class="detail">
+        <div class="wrap">
+          <div class="detail-card">
+            <p class="detail-no">M8</p>
+            <h2>Now serving: you.</h2>
+            <p>Family owned and locally owned. Open 7 days.</p>
+            <a class="detail-phone" href="tel:0484555423">0484 555 423</a>
           </div>
         </div>
       </section>
@@ -138,46 +127,12 @@
       <section class="band band--vanilla band--tight">
         <div class="wrap">
           <h2>Cold, sweet and three colours deep.</h2>
-          <p class="lead">The ice cream and slushies on our logo aren't just for show. They're what the kids make a beeline for, and plenty of the grown-ups too.</p>
-          <div class="treats">
-            <figure class="treat treat--tray">
-              <div class="frame">
-                <span class="sticker" style="--tilt: -3deg">Ice cream</span>
-                <picture>
-                  <source type="image/webp" srcset="./images/photos/treat-bar-ice-cream-cone-4x5-600.webp 600w, ./images/photos/treat-bar-ice-cream-cone-4x5-800.webp 800w, ./images/photos/treat-bar-ice-cream-cone-4x5-1120.webp 1120w" sizes="(max-width: 799px) 92vw, 34vw" />
-                  <img src="./images/photos/treat-bar-ice-cream-cone-4x5-800.jpg" srcset="./images/photos/treat-bar-ice-cream-cone-4x5-600.jpg 600w, ./images/photos/treat-bar-ice-cream-cone-4x5-800.jpg 800w, ./images/photos/treat-bar-ice-cream-cone-4x5-1120.jpg 1120w" sizes="(max-width: 799px) 92vw, 34vw" width="800" height="1000" alt="Ice cream cone with drizzle and sprinkles" loading="lazy" decoding="async" />
-                </picture>
-              </div>
-              <figcaption>
-                <p>Cold, creamy and dripping by the second lick. <span class="confirm">[CONFIRM: soft serve, scoops or both]</span></p>
-              </figcaption>
-            </figure>
-            <figure class="treat">
-              <div class="frame">
-                <span class="sticker" style="--tilt: 2.5deg">Slushies</span>
-                <picture>
-                  <source type="image/webp" srcset="./images/photos/treat-bar-layered-slushie-4x3-700.webp 700w, ./images/photos/treat-bar-layered-slushie-4x3-1000.webp 1000w, ./images/photos/treat-bar-layered-slushie-4x3-1400.webp 1400w" sizes="(max-width: 799px) 92vw, 40vw" />
-                  <img src="./images/photos/treat-bar-layered-slushie-4x3-1000.jpg" srcset="./images/photos/treat-bar-layered-slushie-4x3-700.jpg 700w, ./images/photos/treat-bar-layered-slushie-4x3-1000.jpg 1000w, ./images/photos/treat-bar-layered-slushie-4x3-1400.jpg 1400w" sizes="(max-width: 799px) 92vw, 40vw" width="1000" height="750" alt="Layered blue, pink and yellow slushie in a clear cup" loading="lazy" decoding="async" />
-                </picture>
-              </div>
-              <figcaption>
-                <p>Poured in bright layers and served icy. <span class="confirm">[CONFIRM: flavours]</span></p>
-              </figcaption>
-            </figure>
-            <figure class="treat">
-              <div class="frame">
-                <span class="sticker" style="--tilt: -2deg">Coffee &amp; brekkie</span>
-                <picture>
-                  <source type="image/webp" srcset="./images/photos/treat-bar-flat-white-toastie-4x3-700.webp 700w, ./images/photos/treat-bar-flat-white-toastie-4x3-1000.webp 1000w, ./images/photos/treat-bar-flat-white-toastie-4x3-1400.webp 1400w" sizes="(max-width: 799px) 92vw, 40vw" />
-                  <img src="./images/photos/treat-bar-flat-white-toastie-4x3-1000.jpg" srcset="./images/photos/treat-bar-flat-white-toastie-4x3-700.jpg 700w, ./images/photos/treat-bar-flat-white-toastie-4x3-1000.jpg 1000w, ./images/photos/treat-bar-flat-white-toastie-4x3-1400.jpg 1400w" sizes="(max-width: 799px) 92vw, 40vw" width="1000" height="750" alt="Flat white next to a breakfast toastie" loading="lazy" decoding="async" />
-                </picture>
-              </div>
-              <figcaption>
-                <p>Your morning coffee and something warm to go with it.</p>
-              </figcaption>
-            </figure>
-          </div>
+          <p>The ice cream and slushies on our logo aren't just for show. They're what the kids make a beeline for, and plenty of the grown-ups too. <span class="confirm">[CONFIRM: soft serve, scoops or both]</span></p>
         </div>
+        <figure class="bleed">
+          <img src="./images/photos/treat-bar-ice-cream-cone-4x5-1120.jpg" width="1120" height="1400" alt="Ice cream cone with drizzle and sprinkles" loading="lazy" decoding="async" />
+          <figcaption>Ice cream cone with drizzle and sprinkles.</figcaption>
+        </figure>
       </section>
 
       <section class="band band--wafer">
