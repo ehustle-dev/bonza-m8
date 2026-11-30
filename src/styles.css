@@ -1,15 +1,15 @@
 @font-face {
-  font-family: "Sniglet";
-  src: url("./fonts/sniglet-400.ttf") format("truetype");
+  font-family: "Caprasimo";
+  src: url("./fonts/caprasimo-latin.woff2") format("woff2");
   font-weight: 400;
   font-style: normal;
   font-display: swap;
 }
 
 @font-face {
-  font-family: "Sniglet";
-  src: url("./fonts/sniglet-800.ttf") format("truetype");
-  font-weight: 800;
+  font-family: "Figtree";
+  src: url("./fonts/figtree-latin.woff2") format("woff2");
+  font-weight: 400 700;
   font-style: normal;
   font-display: swap;
 }
@@ -22,7 +22,8 @@
   --muted: #3c4e58;
   --line: rgb(16 32 43 / 16%);
   --header-h: 72px;
-  --font: "Sniglet", "Trebuchet MS", sans-serif;
+  --display: "Caprasimo", "Times New Roman", serif;
+  --font: "Figtree", "Trebuchet MS", sans-serif;
   --shadow-ticket: 6px 6px 0 var(--deep);
 }
 
@@ -57,19 +58,26 @@ a[href^="tel:"] { white-space: nowrap; }
 button, input, select, textarea { font: inherit; color: inherit; }
 
 h1, h2, h3, .display {
-  font-weight: 800;
-  letter-spacing: -0.04em;
-  line-height: 0.94;
+  font-weight: 700;
+  letter-spacing: 0;
+  line-height: 1.08;
   margin: 0;
   text-align: left;
 }
 
-h1 { font-size: clamp(2.7rem, 6.6vw, 6.1rem); max-width: 14ch; }
-.hero h1 { max-width: 16ch; }
+h1, h2, .dish-word, .stand p, .phone-xl, .ticket-phone, .ticket__stub b, .flavour-list li, .words li, .stages b, .btn, .callbar {
+  font-family: var(--display);
+  font-weight: 400;
+  letter-spacing: 0;
+  font-synthesis: none;
+}
+
+h1 { font-size: clamp(2.4rem, 5.4vw, 5.2rem); max-width: 16ch; }
+.hero h1 { font-size: clamp(2.25rem, 4.5vw, 4.5rem); max-width: none; }
 .photo-beat h2 { max-width: 14ch; }
 .band-tight { padding-top: 0; }
 h2 { font-size: clamp(2.1rem, 4.6vw, 4rem); max-width: 14ch; margin-bottom: 0.7rem; }
-h3 { font-size: clamp(1.35rem, 2vw, 1.7rem); letter-spacing: -0.03em; margin: 0 0 0.35rem; }
+h3 { font-size: clamp(1.35rem, 2vw, 1.7rem); letter-spacing: 0; margin: 0 0 0.35rem; }
 
 p { margin: 0 0 0.9rem; max-width: 38rem; }
 p:last-child { margin-bottom: 0; }
@@ -180,9 +188,10 @@ body.has-dark-hero .site-header:not(.is-scrolled):not(.is-open) .logo-for-light 
 }
 
 .nav a {
-  font-weight: 800;
+  font-family: var(--font);
+  font-weight: 700;
   font-size: 1.02rem;
-  letter-spacing: -0.03em;
+  letter-spacing: 0;
   text-decoration: none;
   padding: 0.2rem 0;
 }
@@ -198,8 +207,9 @@ body.has-dark-hero .site-header:not(.is-scrolled):not(.is-open) .logo-for-light 
 .nav-phone { display: none; }
 
 .header-phone {
-  font-weight: 800;
-  letter-spacing: -0.03em;
+  font-family: var(--font);
+  font-weight: 700;
+  letter-spacing: 0;
   text-decoration: none;
   margin-left: 0.4rem;
   min-height: 48px;
@@ -318,8 +328,10 @@ body.has-dark-hero .site-header:not(.is-scrolled):not(.is-open) .logo-for-light 
   padding: 0.75rem 1.2rem;
   background: var(--deep);
   color: var(--light);
-  font-weight: 800;
-  letter-spacing: -0.03em;
+  font-family: var(--display);
+  font-weight: 400;
+  letter-spacing: 0;
+  font-synthesis: none;
   text-decoration: none;
   border: 0;
   border-radius: 2px;
@@ -456,10 +468,10 @@ a.ticket { color: inherit; text-decoration: none; }
 }
 
 .ticket__stub b {
-  font-weight: 800;
-  font-size: clamp(2.4rem, 5vw, 4.2rem);
-  line-height: 0.85;
-  letter-spacing: -0.04em;
+  font-weight: 400;
+  font-size: clamp(2.2rem, 4.2vw, 3.4rem);
+  line-height: 1;
+  letter-spacing: 0;
 }
 
 .ticket__body { padding: 1.15rem 1.3rem 1.25rem; background: var(--paper); }
@@ -480,19 +492,19 @@ a.ticket { color: inherit; text-decoration: none; }
 }
 
 .flavour-list li {
-  font-weight: 800;
+  font-weight: 400;
   font-size: clamp(1.35rem, 2.4vw, 1.9rem);
-  letter-spacing: -0.04em;
-  line-height: 1.05;
+  letter-spacing: 0;
+  line-height: 1.15;
 }
 
 .ticket--close { --stub: 26%; }
 .ticket--close .ticket__body h2 { margin-bottom: 0.2rem; }
 .ticket-phone {
   display: inline-block;
-  font-weight: 800;
+  font-weight: 400;
   font-size: clamp(2rem, 4vw, 3.2rem);
-  letter-spacing: -0.04em;
+  letter-spacing: 0;
   text-decoration: none;
   line-height: 1;
   margin: 0.3rem 0 0.55rem;
@@ -648,7 +660,7 @@ a.ticket { color: inherit; text-decoration: none; }
 .stages b {
   display: block;
   font-size: 2.4rem;
-  letter-spacing: -0.04em;
+  letter-spacing: 0;
   line-height: 1;
   margin-bottom: 0.45rem;
 }
@@ -660,10 +672,10 @@ a.ticket { color: inherit; text-decoration: none; }
 }
 
 .stand p {
-  font-weight: 800;
-  font-size: clamp(2.6rem, 7vw, 5.5rem);
-  letter-spacing: -0.045em;
-  line-height: 0.92;
+  font-weight: 400;
+  font-size: clamp(2.4rem, 6vw, 4.6rem);
+  letter-spacing: 0;
+  line-height: 1.05;
   max-width: none;
   margin: 0;
 }
@@ -688,10 +700,10 @@ a.ticket { color: inherit; text-decoration: none; }
 }
 
 .words li {
-  font-weight: 800;
-  font-size: clamp(1.8rem, 4vw, 3rem);
-  letter-spacing: -0.04em;
-  line-height: 1;
+  font-weight: 400;
+  font-size: clamp(1.7rem, 3.4vw, 2.6rem);
+  letter-spacing: 0;
+  line-height: 1.1;
 }
 
 .steps { list-style: none; margin: 0; padding: 0; max-width: 40rem; }
@@ -749,10 +761,10 @@ a.ticket { color: inherit; text-decoration: none; }
 }
 .dish--flip figure { order: 2; }
 .dish-word {
-  font-size: clamp(3rem, 7vw, 5.4rem);
-  font-weight: 800;
-  letter-spacing: -0.045em;
-  line-height: 0.9;
+  font-size: clamp(2.6rem, 6vw, 4.6rem);
+  font-weight: 400;
+  letter-spacing: 0;
+  line-height: 1.05;
   margin: 0 0 0.7rem;
 }
 
@@ -845,9 +857,9 @@ textarea { min-height: 8rem; resize: vertical; }
 
 .phone-xl {
   display: inline-block;
-  font-weight: 800;
-  font-size: clamp(2.4rem, 6vw, 4.4rem);
-  letter-spacing: -0.045em;
+  font-weight: 400;
+  font-size: clamp(2.1rem, 5vw, 3.6rem);
+  letter-spacing: 0;
   text-decoration: none;
   line-height: 0.95;
   margin: 0.4rem 0 0.8rem;
@@ -896,8 +908,8 @@ textarea { min-height: 8rem; resize: vertical; }
   justify-content: center;
   background: var(--deep);
   color: var(--light);
-  font-weight: 800;
-  letter-spacing: -0.03em;
+  font-weight: 400;
+  letter-spacing: 0;
   text-decoration: none;
   padding-bottom: env(safe-area-inset-bottom);
 }
@@ -911,7 +923,7 @@ textarea { min-height: 8rem; resize: vertical; }
   padding-bottom: 3rem;
 }
 .privacy h1 { margin-bottom: 1rem; }
-.privacy h2 { font-size: clamp(1.6rem, 3vw, 2.2rem); margin-top: 1.6rem; }
+.privacy h2 { font-size: clamp(1.6rem, 3vw, 2.2rem); margin-top: 1.6rem; max-width: none; }
 
 .notfound { min-height: 0; padding: 0; }
 .notfound .hero { min-height: 100vh; width: 100%; }
@@ -968,8 +980,11 @@ dialog.zoom button {
   }
   .nav.is-open { display: flex; }
   .nav a {
-    font-size: clamp(1.8rem, 7vw, 2.4rem);
-    line-height: 1.15;
+    font-family: var(--display);
+    font-weight: 400;
+    font-size: clamp(1.7rem, 6.4vw, 2.2rem);
+    letter-spacing: 0;
+    line-height: 1.2;
     padding: 0.28rem 0;
   }
   .nav-franchise {
@@ -1031,6 +1046,7 @@ dialog.zoom button {
   .home-story,
   .home-franchise,
   .band.home-close { padding: 56px 0; }
+  .home-story .story-grid { grid-template-columns: 1fr; }
 }
 
 @media (prefers-reduced-motion: reduce) {

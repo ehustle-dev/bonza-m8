@@ -6,17 +6,7 @@ Live: https://ehustle-dev.github.io/bonza-m8/
 
 ## Typeface
 
-One family, two weights: **Sniglet** 800 for headlines, 400 for text. Tracking on the big sizes is -4%.
-
-The real headline ("Ice cream, slushies, coffee and food.") was set in five families before this choice:
-
-1. **Rowdies** - a painted fairground sign, but the regular weight is still a shout, so a privacy page would look like a poster.
-2. **Sniglet** - round, a bit wonky, closest to the cheeky Bonza mark without copying the logo's bubble letters. The 400 weight still reads as text.
-3. **Fraunces** - a handsome soft serif. It looks like a specialty cafe, not this brand.
-4. **Baloo 2** - friendly and very readable, and also the default "fun brand" face. Too close to the rounded fonts already used on other FreeWeb sites.
-5. **Shantell Sans** - handwritten and warm, then messy once the lines get long.
-
-Sniglet is the one that looks like Bonza.
+Headlines, buttons and the mobile menu use **Caprasimo** (SIL Open Font License). Cooper Black is a commercial font and is not bundled. Caprasimo is the open-licence face made as a Cooper Black fallback. Body text, the desktop nav and form labels use **Figtree**. Caprasimo keeps its natural tracking.
 
 ## Palette
 
