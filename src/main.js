@@ -5,11 +5,12 @@ const header = document.querySelector(".site-header");
 const toggle = document.querySelector(".nav-toggle");
 const nav = document.querySelector(".nav");
 
-if (toggle && nav) {
+if (toggle && nav && header) {
   const setOpen = (open) => {
     toggle.setAttribute("aria-expanded", String(open));
-    toggle.setAttribute("aria-label", open ? "Close" : "Open navigation");
+    toggle.setAttribute("aria-label", open ? "Close menu" : "Open menu");
     nav.classList.toggle("is-open", open);
+    header.classList.toggle("is-open", open);
     document.body.classList.toggle("nav-open", open);
   };
 
@@ -27,10 +28,10 @@ if (toggle && nav) {
 }
 
 if (header) {
-  const heroPhoto = document.querySelector(".hero-photo");
+  const hero = document.querySelector(".hero, .hero-photo");
   const onScroll = () => {
-    const mark = heroPhoto
-      ? heroPhoto.getBoundingClientRect().bottom <= header.offsetHeight
+    const mark = hero
+      ? hero.getBoundingClientRect().bottom <= header.offsetHeight + 8
       : window.scrollY > 8;
     header.classList.toggle("is-scrolled", mark);
   };
@@ -38,48 +39,21 @@ if (header) {
   window.addEventListener("scroll", onScroll, { passive: true });
 }
 
-const reel = document.querySelector(".reel");
-const reelItems = reel ? [...reel.querySelectorAll("li")] : [];
-if (reel && reelItems.length && !reduce && window.matchMedia("(min-width: 800px)").matches) {
-  const setReel = () => {
-    const bounds = reel.getBoundingClientRect();
-    const total = reel.offsetHeight - window.innerHeight;
-    const passed = Math.min(Math.max(-bounds.top, 0), Math.max(total, 1));
-    const index = Math.min(reelItems.length - 1, Math.floor((passed / total) * reelItems.length));
-    reelItems.forEach((item, i) => item.classList.toggle("is-on", i === index));
+const pour = document.querySelector("[data-pour]");
+if (pour && !reduce) {
+  let raf = 0;
+  const update = () => {
+    raf = 0;
+    const total = pour.offsetHeight - window.innerHeight;
+    const passed = Math.min(Math.max(-pour.getBoundingClientRect().top, 0), Math.max(total, 1));
+    const p = total <= 0 ? 1 : passed / total;
+    pour.style.setProperty("--p", p.toFixed(4));
   };
-  setReel();
-  window.addEventListener("scroll", setReel, { passive: true });
-} else {
-  reelItems.forEach((item) => item.classList.add("is-on"));
-}
-
-const rail = document.querySelector(".rail");
-if (rail && "IntersectionObserver" in window) {
-  const links = [...rail.querySelectorAll("a")];
-  const sections = links
-    .map((link) => document.querySelector(link.getAttribute("href")))
-    .filter(Boolean);
-
-  const mark = (id) => {
-    links.forEach((link) => {
-      const on = link.getAttribute("href") === `#${id}`;
-      link.classList.toggle("is-active", on);
-      if (on) link.setAttribute("aria-current", "true");
-      else link.removeAttribute("aria-current");
-    });
+  const onScroll = () => {
+    if (!raf) raf = requestAnimationFrame(update);
   };
-
-  const railWatch = new IntersectionObserver(
-    (entries) => {
-      const visible = entries
-        .filter((entry) => entry.isIntersecting)
-        .sort((a, b) => b.intersectionRatio - a.intersectionRatio)[0];
-      if (visible) mark(visible.target.id);
-    },
-    { rootMargin: "-30% 0px -55% 0px", threshold: [0.1, 0.3, 0.6] }
-  );
-  sections.forEach((section) => railWatch.observe(section));
+  update();
+  window.addEventListener("scroll", onScroll, { passive: true });
 }
 
 document.querySelectorAll(".faq").forEach((group) => {
@@ -96,6 +70,30 @@ document.querySelectorAll(".faq").forEach((group) => {
     });
   });
 });
+
+const rail = document.querySelector(".rail");
+if (rail && "IntersectionObserver" in window) {
+  const links = [...rail.querySelectorAll("a")];
+  const sections = links.map((link) => document.querySelector(link.getAttribute("href"))).filter(Boolean);
+  const mark = (id) => {
+    links.forEach((link) => {
+      const on = link.getAttribute("href") === `#${id}`;
+      link.classList.toggle("is-active", on);
+      if (on) link.setAttribute("aria-current", "true");
+      else link.removeAttribute("aria-current");
+    });
+  };
+  const watch = new IntersectionObserver(
+    (entries) => {
+      const visible = entries
+        .filter((entry) => entry.isIntersecting)
+        .sort((a, b) => b.intersectionRatio - a.intersectionRatio)[0];
+      if (visible) mark(visible.target.id);
+    },
+    { rootMargin: "-30% 0px -50% 0px", threshold: [0.15, 0.4, 0.7] }
+  );
+  sections.forEach((section) => watch.observe(section));
+}
 
 const zoom = document.querySelector("#zoom");
 if (zoom) {
@@ -134,7 +132,6 @@ if (interestChips) {
     const input = interestChips.querySelector(`input[value="${match}"]`);
     if (input) input.checked = true;
   }
-
   const notes = document.querySelectorAll(".chip-note");
   const syncNotes = () => {
     const selected = interestChips.querySelector("input:checked")?.value || "";
@@ -149,7 +146,6 @@ if (interestChips) {
 
 const emailOk = (value) => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value);
 const dateOk = (value) => /^(\d{1,2})\/(\d{1,2})\/(\d{4})$/.test(value);
-
 const FORM_ENDPOINT = "https://formsubmit.co/ajax/ipayload@icloud.com";
 
 document.querySelectorAll("form[data-form]").forEach((form) => {
@@ -205,12 +201,8 @@ document.querySelectorAll("form[data-form]").forEach((form) => {
     });
 
     if (bad) {
-      const first = form.querySelector("[aria-invalid='true']");
-      first?.focus();
-      if (status) {
-        status.textContent = "";
-        status.className = "form-status";
-      }
+      form.querySelector("[aria-invalid='true']")?.focus();
+      if (status) status.textContent = "";
       return;
     }
 
@@ -225,10 +217,7 @@ document.querySelectorAll("form[data-form]").forEach((form) => {
       button.disabled = true;
       button.textContent = "Sending...";
     }
-    if (status) {
-      status.textContent = "Sending...";
-      status.className = "form-status";
-    }
+    if (status) status.textContent = "Sending...";
 
     const payload = {
       _subject: form.dataset.subject || "Bonza M8 enquiry",
@@ -236,7 +225,6 @@ document.querySelectorAll("form[data-form]").forEach((form) => {
       _captcha: "false",
       form_name: form.dataset.form,
     };
-
     new FormData(form).forEach((value, key) => {
       if (key === "bot-field") return;
       payload[key] = String(value).trim();
@@ -245,10 +233,7 @@ document.querySelectorAll("form[data-form]").forEach((form) => {
     try {
       const response = await fetch(FORM_ENDPOINT, {
         method: "POST",
-        headers: {
-          "Content-Type": "application/json",
-          Accept: "application/json",
-        },
+        headers: { "Content-Type": "application/json", Accept: "application/json" },
         body: JSON.stringify(payload),
       });
       if (!response.ok) throw new Error("Request failed");
@@ -260,9 +245,7 @@ document.querySelectorAll("form[data-form]").forEach((form) => {
       form.reset();
     } catch {
       if (status) {
-        status.textContent =
-          form.dataset.errorSend ||
-          "Sorry, that didn't go through. Try again, or call us on 0484 555 423.";
+        status.textContent = form.dataset.errorSend || "Sorry, that didn't go through. Try again, or call us on 0484 555 423.";
         status.className = "form-status err";
       }
       if (button) {
